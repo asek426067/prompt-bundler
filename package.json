@@ -1,0 +1,15 @@
+{
+  "name": "prompt-bundler",
+  "version": "0.1.0",
+  "description": "Bundle prompt templates and their partials into one resolved file.",
+  "type": "module",
+  "bin": {
+    "pbundle": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "N. Mercier",
+  "license": "MIT"
+}
